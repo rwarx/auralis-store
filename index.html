@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auralis — Premium Audio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <input type="checkbox" id="theme-toggle" class="theme-toggle__input" hidden />
+  <label for="theme-toggle" class="theme-toggle" title="Сменить тему" aria-label="Переключить ночную тему">
+    <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+      <circle cx="12" cy="12" r="4.2" />
+      <path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7" stroke-linecap="round" />
+    </svg>
+    <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+      <path d="M20 14.5A8 8 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5Z" stroke-linejoin="round" />
+    </svg>
+  </label>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__mark"></span>
+        Auralis
+      </a>
+      <nav class="nav">
+        <a href="#" class="nav__link">Наушники</a>
+        <a href="#" class="nav__link">Колонки</a>
+        <a href="#" class="nav__link">Аксессуары</a>
+        <a href="#" class="nav__link">О бренде</a>
+      </nav>
+      <div class="header__actions">
+        <div class="currency" role="radiogroup" aria-label="Валюта">
+          <input type="radio" name="currency" id="cur-rub" class="currency__input" checked />
+          <label for="cur-rub" class="currency__opt">₽</label>
+          <input type="radio" name="currency" id="cur-usd" class="currency__input" />
+          <label for="cur-usd" class="currency__opt">$</label>
+          <input type="radio" name="currency" id="cur-eur" class="currency__input" />
+          <label for="cur-eur" class="currency__opt">€</label>
+        </div>
+        <button class="icon-btn" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button class="icon-btn icon-btn--cart" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 7h13l-1.2 9.5a2 2 0 0 1-2 1.5H9.2a2 2 0 0 1-2-1.5L6 7Z" stroke-linejoin="round" />
+            <path d="M9 7a3 3 0 0 1 6 0" stroke-linecap="round" />
+          </svg>
+          <span class="icon-btn__badge">3</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalog">
+      <div class="container">
+        <div class="catalog__head">
+          <div>
+            <p class="eyebrow">Новая коллекция · 2026</p>
+            <h1 class="catalog__title">Звук, который чувствуешь</h1>
+            <p class="catalog__subtitle">
+              Тщательно подобранная аудиотехника для тех, кто слышит детали.
+              Чистота сигнала, продуманная инженерия и материалы, проверенные временем.
+            </p>
+          </div>
+          <div class="filters" role="tablist" aria-label="Категории">
+            <button class="filter filter--active" role="tab">Все</button>
+            <button class="filter" role="tab">Наушники</button>
+            <button class="filter" role="tab">Колонки</button>
+            <button class="filter" role="tab">In-ear</button>
+          </div>
+        </div>
+
+        <div class="grid">
+          <!-- 1 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="badge badge--accent">Новинка</span>
+              <button class="card__fav" aria-label="В избранное">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20s-7-4.4-7-9.3A3.7 3.7 0 0 1 12 7a3.7 3.7 0 0 1 7 3.7c0 4.9-7 9.3-7 9.3Z" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80" alt="Беспроводные наушники Auralis Horizon" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__name">Horizon One</h3>
+                <span class="card__price"><span class="price price--rub">₽ 34 900</span><span class="price price--usd">$ 379</span><span class="price price--eur">€ 349</span></span>
+              </div>
+              <p class="card__desc">Накладные наушники с активным шумоподавлением и 40-часовым автономным звуком.</p>
+              <div class="swatches" role="radiogroup" aria-label="Цвет">
+                <label class="swatch" style="--sw:#3a3d44" title="Графит"><input type="radio" name="color-1" checked aria-label="Графит"></label>
+                <label class="swatch" style="--sw:#d8c4a3" title="Песочный"><input type="radio" name="color-1" aria-label="Песочный"></label>
+                <label class="swatch" style="--sw:#4f6bff" title="Синий"><input type="radio" name="color-1" aria-label="Синий"></label>
+              </div>
+              <button type="button" class="specs-btn">
+                <span class="specs__label">
+                  <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6h12M8 12h12M8 18h12" stroke-linecap="round"/><circle cx="4" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+                  Характеристики
+                </span>
+                <svg class="specs__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn--primary card__btn">В корзину</button>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="badge badge--best">Хит продаж</span>
+              <button class="card__fav" aria-label="В избранное">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20s-7-4.4-7-9.3A3.7 3.7 0 0 1 12 7a3.7 3.7 0 0 1 7 3.7c0 4.9-7 9.3-7 9.3Z" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <img src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=900&q=80" alt="Студийные наушники Auralis Studio" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__name">Studio Pro</h3>
+                <span class="card__price"><span class="price price--rub">₽ 49 900</span><span class="price price--usd">$ 539</span><span class="price price--eur">€ 499</span></span>
+              </div>
+              <p class="card__desc">Референсный звук для мониторинга. Открытое акустическое оформление и велюровые амбушюры.</p>
+              <div class="swatches" role="radiogroup" aria-label="Цвет">
+                <label class="swatch" style="--sw:#15161a" title="Чёрный"><input type="radio" name="color-2" checked aria-label="Чёрный"></label>
+                <label class="swatch" style="--sw:#c9ccd2" title="Серебристый"><input type="radio" name="color-2" aria-label="Серебристый"></label>
+                <label class="swatch" style="--sw:#7d2b3a" title="Бордовый"><input type="radio" name="color-2" aria-label="Бордовый"></label>
+              </div>
+              <button type="button" class="specs-btn">
+                <span class="specs__label">
+                  <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6h12M8 12h12M8 18h12" stroke-linecap="round"/><circle cx="4" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+                  Характеристики
+                </span>
+                <svg class="specs__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn--primary card__btn">В корзину</button>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="card">
+            <div class="card__media">
+              <button class="card__fav" aria-label="В избранное">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20s-7-4.4-7-9.3A3.7 3.7 0 0 1 12 7a3.7 3.7 0 0 1 7 3.7c0 4.9-7 9.3-7 9.3Z" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?auto=format&fit=crop&w=900&q=80" alt="Беспроводные наушники-вкладыши Auralis Air" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__name">Air Buds</h3>
+                <span class="card__price"><span class="price price--rub">₽ 18 900</span><span class="price price--usd">$ 205</span><span class="price price--eur">€ 189</span></span>
+              </div>
+              <p class="card__desc">Лёгкие TWS-вкладыши с адаптивным ANC и пространственным звуком в кармане.</p>
+              <div class="swatches" role="radiogroup" aria-label="Цвет">
+                <label class="swatch" style="--sw:#f3f3f3" title="Белый"><input type="radio" name="color-3" checked aria-label="Белый"></label>
+                <label class="swatch" style="--sw:#9fd8c4" title="Мятный"><input type="radio" name="color-3" aria-label="Мятный"></label>
+                <label class="swatch" style="--sw:#b9a7e6" title="Лавандовый"><input type="radio" name="color-3" aria-label="Лавандовый"></label>
+              </div>
+              <button type="button" class="specs-btn">
+                <span class="specs__label">
+                  <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6h12M8 12h12M8 18h12" stroke-linecap="round"/><circle cx="4" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+                  Характеристики
+                </span>
+                <svg class="specs__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn--primary card__btn">В корзину</button>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="badge badge--limited">Лимит</span>
+              <button class="card__fav" aria-label="В избранное">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20s-7-4.4-7-9.3A3.7 3.7 0 0 1 12 7a3.7 3.7 0 0 1 7 3.7c0 4.9-7 9.3-7 9.3Z" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=900&q=80" alt="Портативная колонка Auralis Pulse" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__name">Pulse Mini</h3>
+                <span class="card__price"><span class="price price--rub">₽ 22 400</span><span class="price price--usd">$ 243</span><span class="price price--eur">€ 224</span></span>
+              </div>
+              <p class="card__desc">Карманная колонка с честным басом, защитой IP67 и 24 часами работы.</p>
+              <div class="swatches" role="radiogroup" aria-label="Цвет">
+                <label class="swatch" style="--sw:#ff6f9c" title="Розовый"><input type="radio" name="color-4" checked aria-label="Розовый"></label>
+                <label class="swatch" style="--sw:#3f7bff" title="Синий"><input type="radio" name="color-4" aria-label="Синий"></label>
+                <label class="swatch" style="--sw:#ff8a3d" title="Оранжевый"><input type="radio" name="color-4" aria-label="Оранжевый"></label>
+              </div>
+              <button type="button" class="specs-btn">
+                <span class="specs__label">
+                  <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6h12M8 12h12M8 18h12" stroke-linecap="round"/><circle cx="4" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+                  Характеристики
+                </span>
+                <svg class="specs__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn--primary card__btn">В корзину</button>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="card">
+            <div class="card__media">
+              <button class="card__fav" aria-label="В избранное">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20s-7-4.4-7-9.3A3.7 3.7 0 0 1 12 7a3.7 3.7 0 0 1 7 3.7c0 4.9-7 9.3-7 9.3Z" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=80" alt="Домашняя акустика Auralis Room" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__name">Room 360</h3>
+                <span class="card__price"><span class="price price--rub">₽ 41 200</span><span class="price price--usd">$ 448</span><span class="price price--eur">€ 412</span></span>
+              </div>
+              <p class="card__desc">Беспроводная колонка с круговым излучением и калибровкой под акустику комнаты.</p>
+              <div class="swatches" role="radiogroup" aria-label="Цвет">
+                <label class="swatch" style="--sw:#3a3d44" title="Графит"><input type="radio" name="color-5" checked aria-label="Графит"></label>
+                <label class="swatch" style="--sw:#8a8b5a" title="Оливковый"><input type="radio" name="color-5" aria-label="Оливковый"></label>
+                <label class="swatch" style="--sw:#c2674a" title="Терракот"><input type="radio" name="color-5" aria-label="Терракот"></label>
+              </div>
+              <button type="button" class="specs-btn">
+                <span class="specs__label">
+                  <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6h12M8 12h12M8 18h12" stroke-linecap="round"/><circle cx="4" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+                  Характеристики
+                </span>
+                <svg class="specs__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn--primary card__btn">В корзину</button>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="badge badge--accent">Новинка</span>
+              <button class="card__fav" aria-label="В избранное">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20s-7-4.4-7-9.3A3.7 3.7 0 0 1 12 7a3.7 3.7 0 0 1 7 3.7c0 4.9-7 9.3-7 9.3Z" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=900&q=80" alt="Игровая гарнитура Auralis Apex" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__name">Apex Wireless</h3>
+                <span class="card__price"><span class="price price--rub">₽ 27 900</span><span class="price price--usd">$ 303</span><span class="price price--eur">€ 279</span></span>
+              </div>
+              <p class="card__desc">Низкая задержка, микрофон с шумоподавлением и память формы для долгих сессий.</p>
+              <div class="swatches" role="radiogroup" aria-label="Цвет">
+                <label class="swatch" style="--sw:#15161a" title="Чёрный"><input type="radio" name="color-6" checked aria-label="Чёрный"></label>
+                <label class="swatch" style="--sw:#e23b46" title="Красный"><input type="radio" name="color-6" aria-label="Красный"></label>
+                <label class="swatch" style="--sw:#2f6bff" title="Синий"><input type="radio" name="color-6" aria-label="Синий"></label>
+              </div>
+              <button type="button" class="specs-btn">
+                <span class="specs__label">
+                  <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6h12M8 12h12M8 18h12" stroke-linecap="round"/><circle cx="4" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+                  Характеристики
+                </span>
+                <svg class="specs__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn--primary card__btn">В корзину</button>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="card">
+            <div class="card__media">
+              <button class="card__fav" aria-label="В избранное">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20s-7-4.4-7-9.3A3.7 3.7 0 0 1 12 7a3.7 3.7 0 0 1 7 3.7c0 4.9-7 9.3-7 9.3Z" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&q=80" alt="Hi-Fi наушники Auralis Reference" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__name">Reference X</h3>
+                <span class="card__price"><span class="price price--rub">₽ 62 000</span><span class="price price--usd">$ 674</span><span class="price price--eur">€ 620</span></span>
+              </div>
+              <p class="card__desc">Планарные излучатели и алюминиевый корпус для бескомпромиссной детализации.</p>
+              <div class="swatches" role="radiogroup" aria-label="Цвет">
+                <label class="swatch" style="--sw:#c9ccd2" title="Серебристый"><input type="radio" name="color-7" checked aria-label="Серебристый"></label>
+                <label class="swatch" style="--sw:#3a3d44" title="Графит"><input type="radio" name="color-7" aria-label="Графит"></label>
+                <label class="swatch" style="--sw:#cda95c" title="Золотистый"><input type="radio" name="color-7" aria-label="Золотистый"></label>
+              </div>
+              <button type="button" class="specs-btn">
+                <span class="specs__label">
+                  <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6h12M8 12h12M8 18h12" stroke-linecap="round"/><circle cx="4" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+                  Характеристики
+                </span>
+                <svg class="specs__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn--primary card__btn">В корзину</button>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="badge badge--best">Хит продаж</span>
+              <button class="card__fav" aria-label="В избранное">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20s-7-4.4-7-9.3A3.7 3.7 0 0 1 12 7a3.7 3.7 0 0 1 7 3.7c0 4.9-7 9.3-7 9.3Z" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <img src="https://images.unsplash.com/photo-1558756520-22cfe5d382ca?auto=format&fit=crop&w=900&q=80" alt="Настольная колонка Auralis Desk" loading="lazy" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__name">Desk One</h3>
+                <span class="card__price"><span class="price price--rub">₽ 15 600</span><span class="price price--usd">$ 170</span><span class="price price--eur">€ 156</span></span>
+              </div>
+              <p class="card__desc">Компактная настольная акустика с USB-C ЦАП и тёплым ламповым характером.</p>
+              <div class="swatches" role="radiogroup" aria-label="Цвет">
+                <label class="swatch" style="--sw:#c7a87a" title="Дуб"><input type="radio" name="color-8" checked aria-label="Дуб"></label>
+                <label class="swatch" style="--sw:#15161a" title="Чёрный"><input type="radio" name="color-8" aria-label="Чёрный"></label>
+                <label class="swatch" style="--sw:#f3f3f3" title="Белый"><input type="radio" name="color-8" aria-label="Белый"></label>
+              </div>
+              <button type="button" class="specs-btn">
+                <span class="specs__label">
+                  <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 6h12M8 12h12M8 18h12" stroke-linecap="round"/><circle cx="4" cy="6" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.1" fill="currentColor" stroke="none"/></svg>
+                  Характеристики
+                </span>
+                <svg class="specs__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn--primary card__btn">В корзину</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo logo--sm"><span class="logo__mark"></span>Auralis</span>
+      <p class="footer__note">© 2026 Auralis Audio. Сделано для тех, кто слушает.</p>
+    </div>
+  </footer>
+</body>
+</html>
